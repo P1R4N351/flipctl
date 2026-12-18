@@ -135,3 +135,11 @@ All commands POST to `http://127.0.0.1:8765/cmd` with JSON body
 - [flipperdevices/flipperzero-protobuf](https://github.com/flipperdevices/flipperzero-protobuf) — the BLE Serial RPC schema
 - [flipperdevices/Flipper-Android-App](https://github.com/flipperdevices/Flipper-Android-App) — reference implementation of the same RPC, on real hardware
 - [Next-Flip/Momentum-Firmware](https://github.com/Next-Flip/Momentum-Firmware) — firmware fork verified working with this app
+
+## Support
+
+If this work is useful to you, donations are gratefully accepted.
+They are voluntary, unlock nothing, and go to this repository's maintainers (PiSCES).
+
+- Bitcoin: `bc1q4a3lqcg87rvw7vxulausdqhhuwkwwa6w6v4mxx`
+- VitaDB profile: [PiSCES](https://www.rinnegatamante.eu/vitadb/#/user/PiSCES)
