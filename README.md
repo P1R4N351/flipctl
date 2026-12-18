@@ -143,3 +143,5 @@ They are voluntary, unlock nothing, and go to this repository's maintainers (PiS
 
 - Bitcoin: `bc1q4a3lqcg87rvw7vxulausdqhhuwkwwa6w6v4mxx`
 - VitaDB profile: [PiSCES](https://www.rinnegatamante.eu/vitadb/#/user/PiSCES)
+- Hugging Face: [P1R4N351](https://huggingface.co/P1R4N351)
+- Eden Forgejo (Switch ports, BananaNative): [P1R4N351](https://git.eden-emu.dev/P1R4N351)
